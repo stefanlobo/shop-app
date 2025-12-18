@@ -6,6 +6,9 @@ name = "pypi"
 [packages]
 django = "~=5.0.4"
 pillow = "*"
+celery = "==5.4.0"
+flower = "==2.0.1"
+stripe = "==9.3.0"
 
 [dev-packages]
 black = "*"
