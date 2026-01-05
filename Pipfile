@@ -9,6 +9,7 @@ pillow = "*"
 celery = "==5.4.0"
 flower = "==2.0.1"
 stripe = "==9.3.0"
+python-decouple = "==3.8"
 
 [dev-packages]
 black = "*"
